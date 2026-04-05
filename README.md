@@ -14,15 +14,6 @@ A console-based Library Management System built with Core Java and MySQL.
 - Issue Books to Members
 - Return Books with Automatic Fine Calculation (₹5 per day after 14 days)
 
-## Project Structure
-src/library/
-├── DBConnection.java   → MySQL connection
-├── Book.java           → Book model
-├── Member.java         → Member model
-├── BookDAO.java        → Book operations
-├── MemberDAO.java      → Member operations
-├── IssueDAO.java       → Issue and Return operations
-└── Main.java           → Menu and entry point
 ## Database Tables
 - **books** → Stores book details
 - **members** → Stores member details
